@@ -1,0 +1,42 @@
+# Environment & secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Models (large binary files)
+models/whisper.cpp/build/
+models/whisper.cpp/models/*.bin
+models/whisper.cpp/models/*.gguf
+app/coqui_tts/*.pth
+app/coqui_tts/*.onnx
+
+# Generated audio
+data/tts_output/
+data/temp/
+
+# Logs
+log/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

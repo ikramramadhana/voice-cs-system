@@ -1,0 +1,145 @@
+{
+  "description": "Reference transcripts for the 20 code-switching utterances (ID/EN/AR). Used for WER/CER evaluation.",
+  "utterances": [
+    {
+      "id": "audio01",
+      "category": "CS Mostly ID",
+      "text": "Aku mau book flight ke Jeddah minggu depan, bisa bantu schedule?",
+      "dominant_lang": "ID",
+      "langs_present": ["ID", "EN"]
+    },
+    {
+      "id": "audio02",
+      "category": "CS Mostly ID",
+      "text": "Aku butuh travel umrah simple tapi include Madinah visit",
+      "dominant_lang": "ID",
+      "langs_present": ["ID", "EN"]
+    },
+    {
+      "id": "audio03",
+      "category": "CS Mostly EN",
+      "text": "Can you help aku arrange transport dari Jeddah ke Madinah tomorrow",
+      "dominant_lang": "EN",
+      "langs_present": ["EN", "ID"]
+    },
+    {
+      "id": "audio04",
+      "category": "CS Mostly EN",
+      "text": "Explain step by step cara apply visa Saudi dengan benar",
+      "dominant_lang": "EN",
+      "langs_present": ["EN", "ID"]
+    },
+    {
+      "id": "audio05",
+      "category": "CS Mostly AR",
+      "text": "يَا أَخِي، أُرِيدُ book flight إِلَى Jeddah الأُسْبُوعَ القَادِم. هَلْ بِسَ ajida afdhal schedule wa rihlatan mubashirah?",
+      "dominant_lang": "AR",
+      "langs_present": ["AR", "EN", "ID"]
+    },
+    {
+      "id": "audio06",
+      "category": "CS Mostly AR",
+      "text": "أُرِيدُ arrange transport من Jeddah إِلَى Madinah غَداً",
+      "dominant_lang": "AR",
+      "langs_present": ["AR", "EN"]
+    },
+    {
+      "id": "audio07",
+      "category": "Commands",
+      "text": "Book flight ke Jeddah lalu lanjut ke Madinah, schedule terbaik kapan",
+      "dominant_lang": "ID",
+      "langs_present": ["ID", "EN"]
+    },
+    {
+      "id": "audio08",
+      "category": "Commands",
+      "text": "اريد schedule trip dari Jeddah ke Makkah besok pagi",
+      "dominant_lang": "AR",
+      "langs_present": ["AR", "ID", "EN"]
+    },
+    {
+      "id": "audio09",
+      "category": "Commands",
+      "text": "ممكن book transport dari Makkah ke Madinah untuk besok",
+      "dominant_lang": "AR",
+      "langs_present": ["AR", "EN", "ID"]
+    },
+    {
+      "id": "audio10",
+      "category": "Information-Seeking",
+      "text": "Apa perbedaan umrah dan hajj secara detail dalam Islam",
+      "dominant_lang": "ID",
+      "langs_present": ["ID"]
+    },
+    {
+      "id": "audio11",
+      "category": "Information-Seeking",
+      "text": "Kenapa fasting di رمضان itu wajib bagi Muslim",
+      "dominant_lang": "ID",
+      "langs_present": ["ID", "EN", "AR"]
+    },
+    {
+      "id": "audio12",
+      "category": "Information-Seeking",
+      "text": "Bagaimana proses visa Saudi untuk umrah dari Indonesia sekarang",
+      "dominant_lang": "ID",
+      "langs_present": ["ID"]
+    },
+    {
+      "id": "audio13",
+      "category": "Instruction",
+      "text": "Jelaskan step by step cara booking flight ke Jeddah secara online",
+      "dominant_lang": "ID",
+      "langs_present": ["ID", "EN"]
+    },
+    {
+      "id": "audio14",
+      "category": "Instruction",
+      "text": "How to prepare dokumen umrah dari Indonesia dengan benar",
+      "dominant_lang": "EN",
+      "langs_present": ["EN", "ID"]
+    },
+    {
+      "id": "audio15",
+      "category": "Instruction",
+      "text": "Tolong buat checklist persiapan umrah termasuk barang wajib dibawa",
+      "dominant_lang": "ID",
+      "langs_present": ["ID"]
+    },
+    {
+      "id": "audio16",
+      "category": "Instruction",
+      "text": "Guide aku cara pilih hotel di Makkah dekat Haram dengan budget terbatas",
+      "dominant_lang": "EN",
+      "langs_present": ["EN", "ID"]
+    },
+    {
+      "id": "audio17",
+      "category": "Conversational",
+      "text": "Menurut kamu belajar bahasa Arab itu susah gak untuk pemula",
+      "dominant_lang": "ID",
+      "langs_present": ["ID"]
+    },
+    {
+      "id": "audio18",
+      "category": "Conversational",
+      "text": "I feel overwhelmed dengan persiapan umrah, ada tips sederhana?",
+      "dominant_lang": "EN",
+      "langs_present": ["EN", "ID"]
+    },
+    {
+      "id": "audio19",
+      "category": "Conversational",
+      "text": "احيانا saya bingung mulai dari mana untuk umrah",
+      "dominant_lang": "AR",
+      "langs_present": ["AR", "ID"]
+    },
+    {
+      "id": "audio20",
+      "category": "Transformation",
+      "text": "Translate ke English: aku mau pergi ke Makkah minggu depan",
+      "dominant_lang": "ID",
+      "langs_present": ["ID", "EN"]
+    }
+  ]
+}

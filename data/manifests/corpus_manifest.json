@@ -1,0 +1,7 @@
+{
+  "description": "Corpus manifest for CS Speech corpus. Fill audio_path and npm fields per participant.",
+  "format": "{npm_2digit_prefix}{npm_2digit_suffix}_{utterance_id}.wav",
+  "example": "2030_audio01.wav",
+  "mandatory_utterances": ["audio01", "audio02", "audio03", "audio04", "audio05", "audio06"],
+  "participants": []
+}
